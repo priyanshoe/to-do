@@ -110,9 +110,9 @@ export default function TodoPage() {
             bgcolor: string,
             title: string,
             description: string,
-            isCompleted: boolean
+            completed: boolean
           }, index) => (
-            <div key={index} className={`flex items-center justify-between px-2 py-1 mt-6  ${elem.isCompleted ? "bg-gray-800 text-gray-500" : colors[index % colors.length]}`}>
+            <div key={index} className={`flex items-center justify-between px-2 py-1 mt-6  ${elem.completed ? "bg-gray-800 text-gray-500" : colors[index % colors.length]}`}>
               <div>
                 <h2 className="text-2xl font-medium">{elem.title}</h2>
                 <h3 className="text-base w-9/10 ml-2">{elem.description}</h3>
@@ -121,8 +121,8 @@ export default function TodoPage() {
 
                 <div className="flex flex-wrap items-center justify-center gap-6 md:gap-14">
                   <label className="flex gap-3 items-center cursor-pointer">
-                    <span className={`${elem.isCompleted ? "hidden" : ""} text-white-700 select-none`}>Mark as Complete</span>
-                    <input type="checkbox" className="hidden peer" checked={elem.isCompleted} onChange={() => handleComplete(elem.task_id)} />
+                    <span className={`${elem.completed ? "hidden" : ""} text-white-700 select-none`}>Mark as Complete</span>
+                    <input type="checkbox" className="hidden peer" checked={elem.completed} onChange={() => handleComplete(elem.task_id)} />
                     <span className="w-5 h-5 border border-white-600 rounded-full relative flex items-center justify-center peer-checked:after:content-[''] peer-checked:after:w-2.5 peer-checked:after:h-2.5 peer-checked:after:bg-black peer-checked:border-black peer-checked:after:rounded-full peer-checked:after:absolute"></span>
                   </label>
 
