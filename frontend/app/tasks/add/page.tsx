@@ -5,7 +5,7 @@ import { useRouter } from 'next/navigation'
 import axios from 'axios'
 
 export default function Add() {
-  const [task, setTask] = useState({ title: '', description: '' })
+  const [task, setTask] = useState({ title: '', description: '', isCompleted:false })
   const router = useRouter()
 
   const handleSubmit = async (e: React.FormEvent) => {
